@@ -1,0 +1,14 @@
+footer {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  padding-block: 24px;
+  margin-top: 24px;
+  border-top: 1px solid var(--skeleton-color);
+  font: var(--text-sm);
+  color: var(--text-color-secondary);
+}
+
+footer span:first-child {
+  margin-right: auto;
+}
